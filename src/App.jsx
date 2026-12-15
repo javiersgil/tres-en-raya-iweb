@@ -3,6 +3,7 @@ import Header from './Header';
 import Board from './Board';
 import Reset from './Reset';
 import { useState, useEffect } from 'react';
+import 'bootstrap/dist/css/bootstrap.min.css';
 
 const PLAYERX = "Player 1 - Xs";
 const PLAYER0 = "Player 2 - 0s";
@@ -60,9 +61,9 @@ function App() {
   return (
     <div className='App'>
       <h2>Tic Tac Toe</h2>
-      <Header text={text}/>
+      <Header turn={turn}/>
       <Board values={values} appClick={appClick}/>
-      <h3>Número de movimientos: {moves}</h3>
+      <h3>Numero de movimientos: {moves}</h3>
       <Reset resetClick={resetClick}></Reset>
     </div>
   );
